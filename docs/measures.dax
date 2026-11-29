@@ -1,0 +1,50 @@
+// Net revenue after discount.
+Total Sales = SUM(Sales[Sales])
+
+// Sales minus total line cost; negative lines retained.
+Total Profit = SUM(Sales[Profit])
+
+// Distinct orders in the current selection.
+Total Orders = DISTINCTCOUNT(Sales[Order ID])
+
+// Units sold.
+Total Quantity = SUM(Sales[Quantity])
+
+// Weighted margin, not average line margin.
+Profit Margin = DIVIDE([Total Profit], [Total Sales])
+
+// Selected net sales divided by selected distinct orders.
+Average Order Value = DIVIDE([Total Sales], [Total Orders])
+
+// Distinct customers in the selection.
+Total Customers = DISTINCTCOUNT(Sales[Customer ID])
+
+// Number of sales line items.
+Total Lines = COUNTROWS(Sales)
+
+// Average revenue per line item.
+Average Line Sales = AVERAGE(Sales[Sales])
+
+// Unweighted average of line unit prices.
+Average Unit Price = AVERAGE(Sales[Unit Price])
+
+// Unweighted average of line discount fractions.
+Average Discount = AVERAGE(Sales[Discount])
+
+// Count of valid negative-profit lines.
+Loss-Making Lines = CALCULATE([Total Lines], Sales[Profit] < 0)
+
+// Fraction of selected lines with negative profit.
+Loss-Making Line Share = DIVIDE([Loss-Making Lines], [Total Lines])
+
+// Signed sum of negative profits.
+Loss Amount = CALCULATE([Total Profit], Sales[Profit] < 0)
+
+// Count of lines with a nonzero discount.
+Discounted Lines = CALCULATE([Total Lines], Sales[Discount] > 0)
+
+// Negative-profit lines that also have a discount.
+Discounted Loss Lines = CALCULATE([Loss-Making Lines], Sales[Discount] > 0)
+
+// Share of discounted lines with negative profit.
+Discounted Loss Share = DIVIDE([Discounted Loss Lines], [Discounted Lines])
