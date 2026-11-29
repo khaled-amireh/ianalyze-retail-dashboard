@@ -1,0 +1,29 @@
+﻿# Power BI local state and caches
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/*.cache
+**/.pbi/*.tmp
+**/*.pbix.autosave
+**/*.pbix.lock
+**/AutoRecovery*
+
+# Power BI generated and machine-specific files
+**/Settings.json
+**/UserInterfaceState.json
+*.pbix-backup
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+
+# Authoring dependencies and temporary files
+node_modules/
+.npm/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
