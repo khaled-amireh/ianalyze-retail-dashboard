@@ -1,0 +1,274 @@
+/// One row per sales line. Imported authoritative final clean data. Flat model; no relationships required.
+table Sales
+	lineageTag: b513ec37-395d-491d-83f8-3e804b7bf400
+
+	/// Net revenue after discount.
+	measure 'Total Sales' = SUM(Sales[Sales])
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Core KPIs
+		lineageTag: 2c67e8b4-170b-425a-ab37-d05ea1cfbeed
+
+	/// Sales minus total line cost; negative lines retained.
+	measure 'Total Profit' = SUM(Sales[Profit])
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Core KPIs
+		lineageTag: 0d492bb3-7688-43fc-acce-01a3774717d2
+
+	/// Distinct orders in the current selection.
+	measure 'Total Orders' = DISTINCTCOUNT(Sales[Order ID])
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: a50ed760-c844-4930-b9ef-270f5db42be4
+
+	/// Units sold.
+	measure 'Total Quantity' = SUM(Sales[Quantity])
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: b6022da8-f0a8-4ba5-8b1c-2a422e2e4ea9
+
+	/// Weighted margin, not average line margin.
+	measure 'Profit Margin' = DIVIDE([Total Profit], [Total Sales])
+		formatString: 0.00%
+		displayFolder: Core KPIs
+		lineageTag: ed8101d3-1334-4e51-8d14-d2543ecfa4b7
+
+	/// Selected net sales divided by selected distinct orders.
+	measure 'Average Order Value' = DIVIDE([Total Sales], [Total Orders])
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Core KPIs
+		lineageTag: 33f660df-2061-4c22-92af-c5e4b86faa5c
+
+	/// Distinct customers in the selection.
+	measure 'Total Customers' = DISTINCTCOUNT(Sales[Customer ID])
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: beb8b349-cda3-4af3-a27b-1997a97f39fc
+
+	/// Number of sales line items.
+	measure 'Total Lines' = COUNTROWS(Sales)
+		formatString: #,0
+		displayFolder: Core KPIs
+		lineageTag: de5cb1f7-1391-43dd-b6a8-3cc5a113b1a4
+
+	/// Average revenue per line item.
+	measure 'Average Line Sales' = AVERAGE(Sales[Sales])
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Core KPIs
+		lineageTag: fddd5d2a-95a0-4756-9214-97d95b9c83fd
+
+	/// Unweighted average of line unit prices.
+	measure 'Average Unit Price' = AVERAGE(Sales[Unit Price])
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Core KPIs
+		lineageTag: ed84cf86-eab2-4a58-a8b9-bffe552ca339
+
+	/// Unweighted average of line discount fractions.
+	measure 'Average Discount' = AVERAGE(Sales[Discount])
+		formatString: 0.00%
+		displayFolder: Discount and Loss
+		lineageTag: d59533ca-0724-4d6c-b965-5b5e5d11fda7
+
+	/// Count of valid negative-profit lines.
+	measure 'Loss-Making Lines' = CALCULATE([Total Lines], Sales[Profit] < 0)
+		formatString: #,0
+		displayFolder: Discount and Loss
+		lineageTag: a37fa541-d6b8-4e40-a690-ec80a5f3976d
+
+	/// Fraction of selected lines with negative profit.
+	measure 'Loss-Making Line Share' = DIVIDE([Loss-Making Lines], [Total Lines])
+		formatString: 0.00%
+		displayFolder: Discount and Loss
+		lineageTag: b778e7be-f129-4e14-a187-2ea674a67215
+
+	/// Signed sum of negative profits.
+	measure 'Loss Amount' = CALCULATE([Total Profit], Sales[Profit] < 0)
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		displayFolder: Discount and Loss
+		lineageTag: cb554609-7c8e-4baf-ab04-4328c1d99ad9
+
+	/// Count of lines with a nonzero discount.
+	measure 'Discounted Lines' = CALCULATE([Total Lines], Sales[Discount] > 0)
+		formatString: #,0
+		displayFolder: Discount and Loss
+		lineageTag: 7994f48c-47ef-4347-8613-2fbf9b206212
+
+	/// Negative-profit lines that also have a discount.
+	measure 'Discounted Loss Lines' = CALCULATE([Loss-Making Lines], Sales[Discount] > 0)
+		formatString: #,0
+		displayFolder: Discount and Loss
+		lineageTag: caaf1d8b-0735-480c-8a0d-e7f0d3d87fa2
+
+	/// Share of discounted lines with negative profit.
+	measure 'Discounted Loss Share' = DIVIDE([Discounted Loss Lines], [Discounted Lines])
+		formatString: 0.00%
+		displayFolder: Discount and Loss
+		lineageTag: 3ff61bd0-db6f-415c-b98f-c712fd3f22ea
+
+	column 'Line ID'
+		dataType: string
+		lineageTag: cc0ffce5-5019-4b5f-9499-f43202cf4584
+		summarizeBy: none
+		sourceColumn: Line ID
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: d0125299-7190-4490-8aaf-f4e8a0912e52
+		summarizeBy: none
+		sourceColumn: Order ID
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: 9e250061-055f-45b2-8b99-1c709c317c8b
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+	column 'Customer Segment'
+		dataType: string
+		lineageTag: 5532cab1-a047-48b0-8a0c-efbf13f7e7f7
+		summarizeBy: none
+		sourceColumn: Customer Segment
+
+	column Location
+		dataType: string
+		lineageTag: 6c8c011d-f86f-43f9-b2d7-681e536b9dad
+		summarizeBy: none
+		sourceColumn: Location
+
+	column Country
+		dataType: string
+		lineageTag: 52f9945f-cd27-47d2-ab4f-16ae41d04e55
+		summarizeBy: none
+		sourceColumn: Country
+
+	column City
+		dataType: string
+		lineageTag: 46d0b32f-eaaa-49b4-bfe6-9b56e3284c84
+		summarizeBy: none
+		sourceColumn: City
+
+	column Region
+		dataType: string
+		lineageTag: c6c9bce0-fec6-4e35-86fe-77f023068a65
+		summarizeBy: none
+		sourceColumn: Region
+
+	column Category
+		dataType: string
+		lineageTag: a4762f0f-127d-418f-ab86-23a42b85cf05
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Sub-Category
+		dataType: string
+		lineageTag: dcff2e18-7fab-4c5e-ae60-958690e25f18
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+	column 'Product ID'
+		dataType: string
+		lineageTag: 8b9d67e8-cb23-4f4f-9b98-d1c2ed397535
+		summarizeBy: none
+		sourceColumn: Product ID
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: 80829605-1e20-4105-a6cb-530ba27e4695
+		summarizeBy: none
+		sourceColumn: Product Name
+
+	column 'Ship Mode'
+		dataType: string
+		lineageTag: 7bd7b903-2afb-4d8e-ada7-f62cf6c36f75
+		summarizeBy: none
+		sourceColumn: Ship Mode
+
+	column 'Order Date'
+		dataType: dateTime
+		formatString: yyyy-MM-dd
+		lineageTag: 79b02fc0-f9e9-4a3f-9989-40f6b3b561b1
+		summarizeBy: none
+		sourceColumn: Order Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Quantity
+		dataType: int64
+		formatString: #,0
+		lineageTag: f1ff4c9c-59a3-40b8-8503-725838c5a250
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	column 'Unit Price'
+		dataType: decimal
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		lineageTag: ff7729f7-9eef-4eb8-b197-8a085161d1d3
+		summarizeBy: none
+		sourceColumn: Unit Price
+
+	column Discount
+		dataType: double
+		formatString: 0%
+		lineageTag: 7aad8e3c-5d5c-4026-8568-df228c1ef86f
+		summarizeBy: none
+		sourceColumn: Discount
+
+	column Sales
+		dataType: decimal
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		lineageTag: de739810-4a1b-48d5-8597-62b6fb42a2a7
+		summarizeBy: sum
+		sourceColumn: Sales
+
+	column Cost
+		dataType: decimal
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		lineageTag: d5ed4d66-f644-4561-b9e7-c8e924d6f6f4
+		summarizeBy: sum
+		sourceColumn: Cost
+
+	column Profit
+		dataType: decimal
+		formatString: "JOD "#,0.00;"JOD "-#,0.00;"JOD "0.00
+		lineageTag: 57d2617a-b035-48d7-9295-fddb94b12738
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d8cb95ea-7ffd-450f-bbc3-3401469f4f5b
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: e229731b-eb9c-405b-9081-d36cef25934b
+		summarizeBy: none
+		sourceColumn: Year Month
+
+	column Quarter
+		dataType: string
+		lineageTag: 5046a42d-d9e3-4669-a5ac-d5bb9eedb107
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column 'Profit Status'
+		dataType: string
+		lineageTag: aa6fbf36-c7f7-40bf-828f-e0be552d70eb
+		summarizeBy: none
+		sourceColumn: Profit Status
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFilePath), [Delimiter=",", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Line ID", type text}, {"Order ID", type text}, {"Order Date", type date}, {"Customer ID", type text}, {"Customer Segment", type text}, {"Location", type text}, {"Country", type text}, {"City", type text}, {"Region", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product ID", type text}, {"Product Name", type text}, {"Quantity", Int64.Type}, {"Unit Price", Currency.Type}, {"Discount", type number}, {"Sales", Currency.Type}, {"Cost", Currency.Type}, {"Profit", Currency.Type}, {"Ship Mode", type text}}, "en-US"),
+				    Year = Table.AddColumn(Types, "Year", each Date.Year([Order Date]), Int64.Type),
+				    Month = Table.AddColumn(Year, "Year Month", each Date.ToText([Order Date], "yyyy-MM", "en-US"), type text),
+				    Quarter = Table.AddColumn(Month, "Quarter", each Text.From([Year]) & "-Q" & Text.From(Date.QuarterOfYear([Order Date])), type text),
+				    Status = Table.AddColumn(Quarter, "Profit Status", each if [Profit] < 0 then "Loss" else if [Profit] = 0 then "Break-even" else "Profit", type text)
+				in
+				    Status
+

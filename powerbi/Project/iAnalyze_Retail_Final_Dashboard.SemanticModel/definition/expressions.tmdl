@@ -1,0 +1,1 @@
+﻿expression DataFilePath = "C:/PATH/TO/iAnalyze_Retail_Clean.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

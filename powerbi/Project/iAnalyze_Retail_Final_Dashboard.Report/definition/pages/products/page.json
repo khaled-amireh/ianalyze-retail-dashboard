@@ -1,0 +1,136 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "products",
+  "displayName": "Product Performance",
+  "displayOption": "FitToPage",
+  "height": 1000,
+  "width": 1440,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F1F5F9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "v00028",
+      "target": "v00029",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00028",
+      "target": "v00030",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00028",
+      "target": "v00031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00028",
+      "target": "v00032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00029",
+      "target": "v00028",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00029",
+      "target": "v00030",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00029",
+      "target": "v00031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00029",
+      "target": "v00032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00030",
+      "target": "v00028",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00030",
+      "target": "v00029",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00030",
+      "target": "v00031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00030",
+      "target": "v00032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00031",
+      "target": "v00028",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00031",
+      "target": "v00029",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00031",
+      "target": "v00030",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00031",
+      "target": "v00032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00032",
+      "target": "v00028",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00032",
+      "target": "v00029",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00032",
+      "target": "v00030",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00032",
+      "target": "v00031",
+      "type": "DataFilter"
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1f2ca924edd540bfbf94",
+  "displayName": "Executive Overview",
+  "displayOption": "FitToPage",
+  "height": 1000,
+  "width": 1440,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F1F5F9'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "v00009",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00009",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00010",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00011",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00012",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00013",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00014",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00015",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00017",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00016",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00017",
+      "target": "v00018",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00009",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00016",
+      "type": "DataFilter"
+    },
+    {
+      "source": "v00018",
+      "target": "v00017",
+      "type": "DataFilter"
+    }
+  ]
+}

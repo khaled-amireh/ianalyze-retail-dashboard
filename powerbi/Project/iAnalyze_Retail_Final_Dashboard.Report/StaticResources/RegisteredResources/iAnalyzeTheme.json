@@ -1,0 +1,31 @@
+{
+  "name": "iAnalyzeTheme.json",
+  "dataColors": [
+    "#167D91",
+    "#D88A26",
+    "#17324D",
+    "#5D8E68",
+    "#B5473A",
+    "#7662A4"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#17324D",
+  "tableAccent": "#167D91",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#17324D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#17324D"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 22,
+      "color": "#17324D"
+    }
+  }
+}
