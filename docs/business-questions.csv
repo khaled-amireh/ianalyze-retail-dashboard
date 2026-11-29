@@ -1,0 +1,54 @@
+﻿Question ID,Level,Category,Business Question,Suggested Output,Recommended Week,Progress
+BQ-01,Primary,Sales,What are total net sales?,Card,4–5,Not Started
+BQ-02,Primary,Profitability,What is total profit?,Card,4–5,Not Started
+BQ-03,Primary,Orders,How many distinct orders were placed?,Card,4–5,Not Started
+BQ-04,Primary,Time,How do monthly sales change over time?,Line chart,4–5,Not Started
+BQ-05,Primary,Products,Which product categories generate the most sales?,Bar chart,4–5,Not Started
+BQ-06,Primary,Geography,Which regions generate the most profit?,Column chart,4–5,Not Started
+BQ-07,Primary,Filtering,How do results change when filtering by region?,Slicer + charts,4–5,Not Started
+BQ-08,Primary,Insights,What are three evidence-based business observations?,Text summary,4–5,Not Started
+BQ-09,Optional,Sales,Which sub-category has the highest sales?,Choose appropriate visual,4–5,Not Started
+BQ-10,Optional,Sales,Which five products generate the most sales?,Choose appropriate visual,4–5,Not Started
+BQ-11,Optional,Sales,Which five products generate the least sales?,Choose appropriate visual,4–5,Not Started
+BQ-12,Optional,Sales,How does average line-item sales vary by category?,Choose appropriate visual,4–5,Not Started
+BQ-13,Optional,Sales,Which category contributes the largest share of sales?,Choose appropriate visual,4–5,Not Started
+BQ-14,Optional,Sales,Which cities contribute most to sales?,Choose appropriate visual,4–5,Not Started
+BQ-15,Optional,Profitability,Which categories have the highest total profit?,Choose appropriate visual,4–5,Not Started
+BQ-16,Optional,Profitability,Which regions have negative or weak profit margins?,Choose appropriate visual,4–5,Not Started
+BQ-17,Optional,Profitability,Which products have the lowest total profit? Are any loss-making?,Choose appropriate visual,4–5,Not Started
+BQ-18,Optional,Profitability,Which sub-category has the best profit margin?,Choose appropriate visual,4–5,Not Started
+BQ-19,Optional,Profitability,Do high sales always mean high profit?,Choose appropriate visual,4–5,Not Started
+BQ-20,Optional,Profitability,Which city has the highest profit?,Choose appropriate visual,4–5,Not Started
+BQ-21,Optional,Profitability,What proportion of line items have negative profit?,Choose appropriate visual,4–5,Not Started
+BQ-22,Optional,Time,Which month has the highest sales?,Choose appropriate visual,4–5,Not Started
+BQ-23,Optional,Time,How do sales compare between 2024 and 2025?,Choose appropriate visual,4–5,Not Started
+BQ-24,Optional,Time,Which quarter has the highest profit?,Choose appropriate visual,4–5,Not Started
+BQ-25,Optional,Time,Are sales stronger in the final months of the year?,Choose appropriate visual,4–5,Not Started
+BQ-26,Optional,Time,How does monthly profit change over time?,Choose appropriate visual,4–5,Not Started
+BQ-27,Optional,Time,Which category grew most between years?,Choose appropriate visual,4–5,Not Started
+BQ-28,Optional,Customers,Which customer segment generates most sales?,Choose appropriate visual,4–5,Not Started
+BQ-29,Optional,Customers,Which customer segment generates most profit?,Choose appropriate visual,4–5,Not Started
+BQ-30,Optional,Customers,How many unique customers are represented?,Choose appropriate visual,4–5,Not Started
+BQ-31,Optional,Customers,Which segment has the highest average order value?,Choose appropriate visual,4–5,Not Started
+BQ-32,Optional,Customers,Which customer segment buys the most units?,Choose appropriate visual,4–5,Not Started
+BQ-33,Optional,Products,Which products sell the most units?,Choose appropriate visual,4–5,Not Started
+BQ-34,Optional,Products,Which products have the highest average unit price?,Choose appropriate visual,4–5,Not Started
+BQ-35,Optional,Products,Which sub-category sells the most units?,Choose appropriate visual,4–5,Not Started
+BQ-36,Optional,Products,Which category has the highest average discount?,Choose appropriate visual,4–5,Not Started
+BQ-37,Optional,Products,How does product mix vary across regions?,Choose appropriate visual,4–5,Not Started
+BQ-38,Optional,Geography,Which city has the most distinct orders?,Choose appropriate visual,4–5,Not Started
+BQ-39,Optional,Geography,How does category performance vary by region?,Choose appropriate visual,4–5,Not Started
+BQ-40,Optional,Geography,Which region has the highest average order value?,Choose appropriate visual,4–5,Not Started
+BQ-41,Optional,Geography,Which region sells the most units?,Choose appropriate visual,4–5,Not Started
+BQ-42,Optional,Geography,Which cities have high sales but low margins?,Choose appropriate visual,4–5,Not Started
+BQ-43,Optional,Discounts,How does profit vary across discount levels?,Choose appropriate visual,4–5,Not Started
+BQ-44,Optional,Discounts,Which category receives the largest discounts?,Choose appropriate visual,4–5,Not Started
+BQ-45,Optional,Discounts,What share of discounted line items is unprofitable?,Choose appropriate visual,4–5,Not Started
+BQ-46,Optional,Discounts,Which region and category combinations warrant a discount policy review?,Choose appropriate visual,4–5,Not Started
+BQ-47,Bonus,Data Quality,How many unique Line IDs were duplicated?,Investigation / measure,2–3,Not Started
+BQ-48,Bonus,Data Quality,Which City blanks can be recovered from Location?,Investigation / measure,2–3,Not Started
+BQ-49,Bonus,Data Quality,Which fields can be reconstructed from other fields?,Investigation / measure,2–3,Not Started
+BQ-50,Bonus,Business,Recommend a discount policy based on observed results.,Investigation / measure,3–6,Not Started
+BQ-51,Bonus,Business,Identify one possible business risk and explain uncertainty.,Investigation / measure,3–6,Not Started
+BQ-52,Bonus,DAX,Create a correct Average Order Value measure.,Investigation / measure,3–6,Not Started
+BQ-53,Bonus,DAX,Create a Year-over-Year Sales Growth measure.,Investigation / measure,3–6,Not Started
